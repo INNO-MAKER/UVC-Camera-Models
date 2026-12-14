@@ -14,7 +14,7 @@ A quick reference to INNO-MAKER UVC camera modules. Pick a model by interface, r
 | Focus type                          | Models                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | ---                                 | ---                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | Auto-Focus (lens focuses by itself) | [U20CAM-8MP-AF](https://github.com/INNO-MAKER/U20CAM-8MP-AF)<br>[U20-16MP-AF](https://github.com/INNO-MAKER/U20-16MP-AF)<br>[U20CAM-50MP-AF](https://github.com/INNO-MAKER/U20CAM-50MP-AF)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Manual-Focus (lens set by hand) | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P)<br>[U20CAM-1080P-S1](https://github.com/INNO-MAKER/U20CAM-1080P-S1)<br>[U20CAM-1080P-S2](https://github.com/INNO-MAKER/U20CAM-1080P-S2)<br>[U20CAM-1080P-WDR](https://github.com/INNO-MAKER/U20CAM-1080P-WDR)<br>[U20CAM-1080PD-N-S1](https://github.com/INNO-MAKER/U20CAM-1080PD-N-S1)<br>[U20CAM-4M](https://github.com/INNO-MAKER/U20CAM-4M)<br>[U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1)<br>[U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1)<br>[U30CAM-4K-S1](https://github.com/INNO-MAKER/U30CAM-4K-S1)<br>[U30CAM-4K-S2](https://github.com/INNO-MAKER/U30CAM-4K-S2)<br>[U30CAM-IMX678-S1](https://github.com/INNO-MAKER/U30CAM-IMX678-S1) |
+| Manual-Focus (lens set by hand) | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P)<br>[U20CAM-1080P-S1](https://github.com/INNO-MAKER/U20CAM-1080P-S1)<br>[U20CAM-1080P-S2](https://github.com/INNO-MAKER/U20CAM-1080P-S2)<br>[U20CAM-1080P-WDR](https://github.com/INNO-MAKER/U20CAM-1080P-WDR)<br>[U20CAM-1080PD-N-S1](https://github.com/INNO-MAKER/U20CAM-1080PD-N-S1)<br>[U20CAM-4M](https://github.com/INNO-MAKER/U20CAM-4M)<br>[U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1)<br>[U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1)<br>[U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M)<br>[U30CAM-4K-S1](https://github.com/INNO-MAKER/U30CAM-4K-S1)<br>[U30CAM-4K-S2](https://github.com/INNO-MAKER/U30CAM-4K-S2)<br>[U30CAM-IMX678-S1](https://github.com/INNO-MAKER/U30CAM-IMX678-S1) |
 
 ## Choose by shutter type
 
@@ -31,7 +31,7 @@ WDR/HDR helps retain detail in scenes with both bright and dark areas.
 
 | WDR/HDR | Models |
 |---|---|
-| Yes | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P)<br>[U20CAM-1080P-WDR](https://github.com/INNO-MAKER/U20CAM-1080P-WDR)<br>[U20CAM-1080PD-N-S1](https://github.com/INNO-MAKER/U20CAM-1080PD-N-S1)<br>[U20-16MP-AF](https://github.com/INNO-MAKER/U20-16MP-AF)<br>[U20CAM-50MP-AF](https://github.com/INNO-MAKER/U20CAM-50MP-AF)<br>[U20CAM-4M](https://github.com/INNO-MAKER/U20CAM-4M)<br>[U20CAM-8MP-AF](https://github.com/INNO-MAKER/U20CAM-8MP-AF)<br>[U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1)<br>[U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1)<br>[U30CAM-4K-S1](https://github.com/INNO-MAKER/U30CAM-4K-S1)<br>[U30CAM-4K-S2](https://github.com/INNO-MAKER/U30CAM-4K-S2)<br>[U30CAM-IMX678-S1](https://github.com/INNO-MAKER/U30CAM-IMX678-S1) |
+| Yes | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P)<br>[U20CAM-1080P-WDR](https://github.com/INNO-MAKER/U20CAM-1080P-WDR)<br>[U20CAM-1080PD-N-S1](https://github.com/INNO-MAKER/U20CAM-1080PD-N-S1)<br>[U20-16MP-AF](https://github.com/INNO-MAKER/U20-16MP-AF)<br>[U20CAM-50MP-AF](https://github.com/INNO-MAKER/U20CAM-50MP-AF)<br>[U20CAM-4M](https://github.com/INNO-MAKER/U20CAM-4M)<br>[U20CAM-8MP-AF](https://github.com/INNO-MAKER/U20CAM-8MP-AF)<br>[U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1)<br>[U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1)<br>[U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M)<br>[U30CAM-4K-S1](https://github.com/INNO-MAKER/U30CAM-4K-S1)<br>[U30CAM-4K-S2](https://github.com/INNO-MAKER/U30CAM-4K-S2)<br>[U30CAM-IMX678-S1](https://github.com/INNO-MAKER/U30CAM-IMX678-S1) |
 | None | [U20CAM-1080P-S1](https://github.com/INNO-MAKER/U20CAM-1080P-S1)<br>[U20CAM-1080P-S2](https://github.com/INNO-MAKER/U20CAM-1080P-S2) |
 
 ---
@@ -53,8 +53,8 @@ WDR/HDR helps retain detail in scenes with both bright and dark areas.
 | [U20CAM-1080PD-N-S1](https://github.com/INNO-MAKER/U20CAM-1080PD-N-S1) | 1920x1080 @30fps | 1/2.7 Inch | 110° | USB 2.0 |
 | [U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1) | 1920x1080 @60fps | 1/2.8 Inch | 134.8° | USB 2.0 |
 | [U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1) | 1920x1080 @60fps | 1/2.8 Inch | 134.8° | USB 2.0 |
+| [U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M) | 1280x800 @120fps | 1/4 Inch | 86° | USB 2.0 |
 | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P) | 1280x720 @30fps | 1/4 Inch | 120° | USB 2.0 |
-| [U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M) | — | — | — | USB 2.0 |
 | [U30CAM-4K-BW-S1](https://github.com/INNO-MAKER/U30CAM-4K-BW-S1) | — | — | — | USB 3.0 |
 
 ## Choose by max MJPG FrameRate
@@ -63,6 +63,7 @@ Frame rate is the value available at each model's maximum MJPG resolution (highe
 
 | Model | Max frame rate (MJPG) | Sensor size | Interface |
 | --- | --- | --- | --- |
+| [U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M) | 1280x800 @120fps | 1/4 Inch | USB 2.0 |
 | [U30CAM-IMX678-S1](https://github.com/INNO-MAKER/U30CAM-IMX678-S1) | 3840x2160 @60fps | 1/1.8 Inch | USB 3.0 |
 | [U20CAM-IMX662-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-S1) | 1920x1080 @60fps | 1/2.8 Inch | USB 2.0 |
 | [U20CAM-IMX662-BW-S1](https://github.com/INNO-MAKER/U20CAM-IMX662-BW-S1) | 1920x1080 @60fps | 1/2.8 Inch | USB 2.0 |
@@ -77,7 +78,6 @@ Frame rate is the value available at each model's maximum MJPG resolution (highe
 | [U20CAM-720P](https://github.com/INNO-MAKER/U20CAM-720P) | 1280x720 @30fps | 1/4 Inch | USB 2.0 |
 | [U20-16MP-AF](https://github.com/INNO-MAKER/U20-16MP-AF) | 4656x3496 @15fps | 1/2.8 Inch | USB 2.0 |
 | [U20CAM-50MP-AF](https://github.com/INNO-MAKER/U20CAM-50MP-AF) | 8192x6144 @5fps | 1/1.56 Inch | USB 2.0 |
-| [U20CAM-9281M](https://github.com/INNO-MAKER/U20CAM-9281M) | — | — | USB 2.0 |
 | [U30CAM-4K-BW-S1](https://github.com/INNO-MAKER/U30CAM-4K-BW-S1) | — | — | USB 3.0 |
 
 ## Choose by SONY STARVIS
